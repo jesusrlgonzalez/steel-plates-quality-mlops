@@ -4,6 +4,8 @@
 
 **[Demo en vivo](https://huggingface.co/spaces/JesusRLGonzalez/steel-plates-quality-mlops)** | **[Página del proyecto](https://jesusrlgonzalez.github.io/steel-plates-quality-mlops/)**
 
+> **¿Tienes este problema?** Este repositorio es una muestra abierta del método. Mira [el problema y lo que propongo](https://jesusrlgonzalez.github.io/landing/soluciones/que-piezas-debe-revisar-una-persona/) o mis [productos y servicios](https://jesusrlgonzalez.github.io/landing/productos/).
+
 **Un problema industrial de calidad convertido en evidencia medible: contrato de datos, validación científica, un modelo evaluado una sola vez sobre un holdout independiente, análisis de errores y apoyo a la decisión en Power BI, todo reproducible desde este repositorio.**
 
 ## En un minuto
